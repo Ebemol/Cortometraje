@@ -130,7 +130,7 @@ function Page() {
 
             <div style={{ maxWidth: 760, margin: '0 auto' }}>
               <div className="tree-video-frame">
-                <VideoSlot slot="documentary" label="Documental — Lo que queda después" defaultSrc={assets.cortos[1]}/>
+                <VideoSlot slot="documentary" label="Documental — Lo que queda después" defaultSrc="https://drive.google.com/file/d/1Qua2EBIRkv0u5uvcBabqjlkKTvuHdG8Z/preview"/>
               </div>
               <div className="meta-duration">
                 <Txt k="docDuration" /> · <Txt k="treeDocSubtitle" />

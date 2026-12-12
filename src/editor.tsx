@@ -11,8 +11,7 @@ import {
 } from 'react';
 import { initialTexts } from './content';
 
-const STORAGE_KEY = 'album_lo_que_queda_despues_v2';
-
+const STORAGE_KEY = 'album_lo_que_queda_despues_v3';
 /** undefined = usar el valor por defecto · null = quitado · string = valor subido */
 type MediaMap = Record<string, string | null>;
 
