@@ -130,7 +130,7 @@ function Page() {
 
             <div style={{ maxWidth: 760, margin: '0 auto' }}>
               <div className="tree-video-frame">
-                <VideoSlot slot="documentary" label="Documental — Lo que queda después" />
+                <VideoSlot slot="documentary" label="Documental — Lo que queda después" defaultSrc={assets.cortos[1]}/>
               </div>
               <div className="meta-duration">
                 <Txt k="docDuration" /> · <Txt k="treeDocSubtitle" />
@@ -167,7 +167,7 @@ function Page() {
               </div>
               <div>
                 <div className="tree-video-frame">
-                  <VideoSlot slot="testimonial_2" label="Testimonio de Rosembert" />
+                  <VideoSlot slot="testimonial_2" label="Testimonio de Rosembert" defaultSrc={assets.cortos[0]} />
                 </div>
                 <p className="center" style={{ marginTop: '0.85rem' }}>
                   <Txt style={nameTag} k="testimonial2Name" />

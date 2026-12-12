@@ -1,6 +1,8 @@
 import cover from './assets/cover.jpg';
 import portrait from './assets/portrait.jpg';
 import testimonial1 from './assets/testimonial-1.mp4';
+import papa from './assets/Video Papá - Mini Documental.mp4'
+import hijo from './assets/Video Corto - Hermana.mp4'
 import gallery1 from './assets/gallery-1.jpg';
 import gallery2 from './assets/gallery-2.jpg';
 import gallery3 from './assets/gallery-3.jpg';
@@ -24,4 +26,5 @@ export const assets = {
   gallery: [gallery1, gallery2, gallery3, gallery4, gallery5, gallery6, gallery7, gallery8,imagen1,imagen2],
   teaching3,
   illness: [illness1, illness2, illness3, illness4],
+  cortos:[papa,hijo]
 };

@@ -11,7 +11,7 @@ import {
 } from 'react';
 import { initialTexts } from './content';
 
-const STORAGE_KEY = 'album_lo_que_queda_despues_standalone';
+const STORAGE_KEY = 'album_lo_que_queda_despues_v2';
 
 /** undefined = usar el valor por defecto · null = quitado · string = valor subido */
 type MediaMap = Record<string, string | null>;
@@ -95,13 +95,17 @@ export function EditorProvider({ children }: { children: ReactNode }) {
   const activeSlot = useRef<string | null>(null);
 
   // Persistencia
-  useEffect(() => {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify({ texts, photos, videos }));
-    } catch {
-      /* cuota llena o storage bloqueado */
-    }
-  }, [texts, photos, videos]);
+// Persistencia
+useEffect(() => {
+  const textOverrides = Object.fromEntries(
+    Object.entries(texts).filter(([k, v]) => v !== initialTexts[k]),
+  );
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({ texts: textOverrides, photos, videos }));
+  } catch {
+    /* cuota llena o storage bloqueado */
+  }
+}, [texts, photos, videos]);
 
   // Ctrl/Cmd + Shift + E → mostrar/ocultar botón de edición
   useEffect(() => {

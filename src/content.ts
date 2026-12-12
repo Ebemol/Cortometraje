@@ -97,7 +97,17 @@ export const initialTexts: Record<string, string> = {
   "review3Author": "[Nombre · Docente o invitado]",
   "letterKicker": "De su familia",
   "letterTitle": "Una carta",
-  "letterBody": "[Texto de la carta]",
+  "letterBody": `Para mi madre, a quien quiero muchísimo.
+
+  Durante mucho tiempo pensé que estarías conmigo por mucho más tiempo. Nunca imaginé que todo pasaría tan rápido, ni que algún día tendría que enfrentar la idea de que un ser tan querido como tú ya no estaría a mi lado.
+
+  Tu ausencia es algo que todavía me cuesta asimilar. Cada vez que lo recuerdo, siento un vacío muy grande. A veces, al ver a jóvenes compartiendo momentos con sus madres, no puedo evitar recordar todas aquellas experiencias que viví contigo y pensar en lo mucho que significaron para mí.
+
+  También recuerdo el impacto que dejaste en nuestra familia, los valores que inculcaste en tus hijos y esa manera tan tuya de estar siempre atenta a cualquier situación, procurando que todos estuviéramos bien.
+
+  Gracias, mamá, por cada enseñanza, por todo lo que nos diste y por la persona que ayudaste a formar en mí. Aunque hoy ya no pueda compartir esos momentos contigo, muchas de tus enseñanzas siguen presentes en mi día a día, en mis decisiones y en la persona que soy.
+
+  Quizá ya no pueda tenerte a mi lado, pero siempre llevaré conmigo una parte de ti.`,
   "creditsKicker": "Detrás de cámaras",
   "creditsTitle": "Ficha técnica",
   "creditDireccion": "[Nombre]",
